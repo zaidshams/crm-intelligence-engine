@@ -79,3 +79,17 @@ Develop governed metrics and role-based reporting for operational, management, a
 ### Phase 4: AI Administration
 
 Introduce controlled AI-assisted practices for CRM documentation, quality assurance, analysis, and administrator productivity.
+
+## Professional Documentation
+
+This repository documents not only implementation concepts, but also the reasoning behind architectural decisions, data definitions, workflow controls, and governance practices. The [documentation system](docs/documentation-snapshots/01-overview.md) is structured as an internal knowledge base for a Revenue Operations and Enterprise CRM implementation engagement.
+
+- [Documentation System Overview](docs/documentation-snapshots/01-overview.md)
+- [Workflow Catalog](docs/documentation-snapshots/02-workflow-catalog.md)
+- [Property Dictionary](docs/documentation-snapshots/03-property-dictionary.md)
+- [Object Relationships](docs/documentation-snapshots/04-object-relationships.md)
+- [Automation Registry](docs/documentation-snapshots/05-automation-registry.md)
+- [Architecture Decisions](docs/documentation-snapshots/06-architecture-decisions.md)
+- [Change Log](docs/documentation-snapshots/07-change-log.md)
+- [Documentation Standards](docs/documentation-snapshots/08-documentation-standards.md)
+- [Documentation Snapshots](docs/documentation-snapshots/09-documentation-snapshots.md)
